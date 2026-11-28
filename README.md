@@ -12,6 +12,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent articles on [localheinz.com](https://localheinz.com/articles/)
 
+- [Accessing a system-wide Ghostty terminal via hotkey on macOS](https://localheinz.com/articles/2026/11/28/accessing-a-system-wide-ghostty-terminal-via-hotkey-on-macos/) (today)
 - [Ignoring errors reported by PHPStan](https://localheinz.com/articles/2026/11/22/ignoring-errors-reported-by-phpstan/) (6 days ago)
 - [Using Taskfiles instead of Makefiles](https://localheinz.com/articles/2026/11/07/using-taskfiles-instead-of-makefiles/) (3 weeks ago)
 - [Installing PHP with Homebrew](https://localheinz.com/articles/2026/10/31/installing-php-with-homebrew/) (4 weeks ago)
@@ -21,11 +22,10 @@ With my [services](https://localheinz.com/services/), I can help your business b
 - [Introducing PHP-CS-Fixer into legacy projects](https://localheinz.com/articles/2023/04/10/introducing-php-cs-fixer-into-legacy-projects/) (3 years ago)
 - [Collecting line, branch, and path coverage with PHPUnit](https://localheinz.com/articles/2023/03/22/collecting-line-branch-and-path-coverage-with-phpunit/) (3 years ago)
 - [Avoiding one-liners in PHP](https://localheinz.com/articles/2023/03/18/avoiding-one-liners-in-php/) (3 years ago)
-- [Sharing configurations for PHP-CS-Fixer across projects](https://localheinz.com/articles/2023/03/10/sharing-configurations-for-php-cs-fixer-across-projects/) (3 years ago)
 
 ### Recent releases I have contributed to
 
-- [`ergebnis/rector-config:0.4.0`](https://github.com/ergebnis/rector-config/releases/tag/0.4.0) (today)
+- [`ergebnis/rector-config:0.5.0`](https://github.com/ergebnis/rector-config/releases/tag/0.5.0) (today)
 - [`ergebnis/rector-rules:1.22.2`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.2) (today)
 - [`ergebnis/phpunit-agent-reporter:1.8.0`](https://github.com/ergebnis/phpunit-agent-reporter/releases/tag/1.8.0) (1 day ago)
 - [`ergebnis/agent-detector:3.0.0`](https://github.com/ergebnis/agent-detector/releases/tag/3.0.0) (1 day ago)
