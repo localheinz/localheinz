@@ -12,7 +12,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent articles on [localheinz.com](https://localheinz.com/articles/)
 
-- [Accessing a system-wide Ghostty terminal via hotkey on macOS](https://localheinz.com/articles/2026/11/28/accessing-a-system-wide-ghostty-terminal-via-hotkey-on-macos/) (2 days ago)
+- [Accessing a system-wide Ghostty terminal via hotkey on macOS](https://localheinz.com/articles/2026/11/28/accessing-a-system-wide-ghostty-terminal-via-hotkey-on-macos/) (3 days ago)
 - [Ignoring errors reported by PHPStan](https://localheinz.com/articles/2026/11/22/ignoring-errors-reported-by-phpstan/) (1 week ago)
 - [Using Taskfiles instead of Makefiles](https://localheinz.com/articles/2026/11/07/using-taskfiles-instead-of-makefiles/) (3 weeks ago)
 - [Installing PHP with Homebrew](https://localheinz.com/articles/2026/10/31/installing-php-with-homebrew/) (1 month ago)
@@ -25,16 +25,16 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
-- [`ergebnis/rector-rules:1.22.3`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.3) (1 day ago)
-- [`ergebnis/rector-config:0.5.0`](https://github.com/ergebnis/rector-config/releases/tag/0.5.0) (2 days ago)
-- [`ergebnis/phpunit-agent-reporter:1.8.0`](https://github.com/ergebnis/phpunit-agent-reporter/releases/tag/1.8.0) (3 days ago)
-- [`ergebnis/agent-detector:3.0.0`](https://github.com/ergebnis/agent-detector/releases/tag/3.0.0) (3 days ago)
-- [`ergebnis/version:1.8.0`](https://github.com/ergebnis/version/releases/tag/1.8.0) (5 days ago)
-- [`ergebnis/php-cs-fixer-config:6.68.0`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.68.0) (5 days ago)
-- [`ergebnis/twig-front-matter:1.7.0`](https://github.com/ergebnis/twig-front-matter/releases/tag/1.7.0) (6 days ago)
-- [`ergebnis/phpunit-slow-test-detector:2.29.0`](https://github.com/ergebnis/phpunit-slow-test-detector/releases/tag/2.29.0) (6 days ago)
-- [`ergebnis/phpstan-rules:2.19.0`](https://github.com/ergebnis/phpstan-rules/releases/tag/2.19.0) (6 days ago)
-- [`ergebnis/license:2.11.0`](https://github.com/ergebnis/license/releases/tag/2.11.0) (6 days ago)
+- [`ergebnis/rector-rules:1.22.3`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.3) (2 days ago)
+- [`ergebnis/rector-config:0.5.0`](https://github.com/ergebnis/rector-config/releases/tag/0.5.0) (3 days ago)
+- [`ergebnis/phpunit-agent-reporter:1.8.0`](https://github.com/ergebnis/phpunit-agent-reporter/releases/tag/1.8.0) (4 days ago)
+- [`ergebnis/agent-detector:3.0.0`](https://github.com/ergebnis/agent-detector/releases/tag/3.0.0) (4 days ago)
+- [`ergebnis/version:1.8.0`](https://github.com/ergebnis/version/releases/tag/1.8.0) (6 days ago)
+- [`ergebnis/php-cs-fixer-config:6.68.0`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.68.0) (6 days ago)
+- [`ergebnis/twig-front-matter:1.7.0`](https://github.com/ergebnis/twig-front-matter/releases/tag/1.7.0) (1 week ago)
+- [`ergebnis/phpunit-slow-test-detector:2.29.0`](https://github.com/ergebnis/phpunit-slow-test-detector/releases/tag/2.29.0) (1 week ago)
+- [`ergebnis/phpstan-rules:2.19.0`](https://github.com/ergebnis/phpstan-rules/releases/tag/2.19.0) (1 week ago)
+- [`ergebnis/license:2.11.0`](https://github.com/ergebnis/license/releases/tag/2.11.0) (1 week ago)
 
 ### Recent followers on GitHub
 
