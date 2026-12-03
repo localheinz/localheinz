@@ -12,7 +12,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent articles on [localheinz.com](https://localheinz.com/articles/)
 
-- [Accessing a system-wide Ghostty terminal via hotkey on macOS](https://localheinz.com/articles/2026/11/28/accessing-a-system-wide-ghostty-terminal-via-hotkey-on-macos/) (4 days ago)
+- [Accessing a system-wide Ghostty terminal via hotkey on macOS](https://localheinz.com/articles/2026/11/28/accessing-a-system-wide-ghostty-terminal-via-hotkey-on-macos/) (5 days ago)
 - [Ignoring errors reported by PHPStan](https://localheinz.com/articles/2026/11/22/ignoring-errors-reported-by-phpstan/) (1 week ago)
 - [Using Taskfiles instead of Makefiles](https://localheinz.com/articles/2026/11/07/using-taskfiles-instead-of-makefiles/) (3 weeks ago)
 - [Installing PHP with Homebrew](https://localheinz.com/articles/2026/10/31/installing-php-with-homebrew/) (1 month ago)
@@ -25,16 +25,16 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
-- [`teapot-php/status-code:2.6.0`](https://github.com/teapot-php/status-code/releases/tag/2.6.0) (today)
-- [`friendsoftwig/twigcs:v6.7.0`](https://github.com/friendsoftwig/twigcs/releases/tag/v6.7.0) (today)
-- [`ergebnis/php-cs-fixer-config:6.69.0`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.0) (today)
-- [`ergebnis/rector-rules:1.22.3`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.3) (3 days ago)
-- [`ergebnis/rector-config:0.5.0`](https://github.com/ergebnis/rector-config/releases/tag/0.5.0) (4 days ago)
-- [`ergebnis/phpunit-agent-reporter:1.8.0`](https://github.com/ergebnis/phpunit-agent-reporter/releases/tag/1.8.0) (5 days ago)
-- [`ergebnis/agent-detector:3.0.0`](https://github.com/ergebnis/agent-detector/releases/tag/3.0.0) (5 days ago)
-- [`ergebnis/version:1.8.0`](https://github.com/ergebnis/version/releases/tag/1.8.0) (1 week ago)
-- [`ergebnis/twig-front-matter:1.7.0`](https://github.com/ergebnis/twig-front-matter/releases/tag/1.7.0) (1 week ago)
-- [`ergebnis/phpunit-slow-test-detector:2.29.0`](https://github.com/ergebnis/phpunit-slow-test-detector/releases/tag/2.29.0) (1 week ago)
+- [`bwaidelich/dcb-eventstore:5.0.6`](https://github.com/bwaidelich/dcb-eventstore/releases/tag/5.0.6) (today)
+- [`bwaidelich/command-jobs:1.5.1`](https://github.com/bwaidelich/command-jobs/releases/tag/1.5.1) (today)
+- [`bwaidelich/subscription-engine:2.1.0`](https://github.com/bwaidelich/subscription-engine/releases/tag/2.1.0) (1 day ago)
+- [`bwaidelich/dcb-eventstore-doctrine:7.0.1`](https://github.com/bwaidelich/dcb-eventstore-doctrine/releases/tag/7.0.1) (1 day ago)
+- [`teapot-php/status-code:2.6.0`](https://github.com/teapot-php/status-code/releases/tag/2.6.0) (1 day ago)
+- [`friendsoftwig/twigcs:v6.7.0`](https://github.com/friendsoftwig/twigcs/releases/tag/v6.7.0) (1 day ago)
+- [`ergebnis/php-cs-fixer-config:6.69.0`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.0) (1 day ago)
+- [`ergebnis/rector-rules:1.22.3`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.3) (4 days ago)
+- [`ergebnis/rector-config:0.5.0`](https://github.com/ergebnis/rector-config/releases/tag/0.5.0) (5 days ago)
+- [`ergebnis/phpunit-agent-reporter:1.8.0`](https://github.com/ergebnis/phpunit-agent-reporter/releases/tag/1.8.0) (6 days ago)
 
 ### Recent followers on GitHub
 
