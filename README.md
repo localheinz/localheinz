@@ -25,7 +25,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
-- [`sebastianbergmann/phpunit:13.5.0`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.0) (today)
+- [`sebastianbergmann/phpunit:13.5.1`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.1) (today)
 - [`PHP-CS-Fixer/PHP-CS-Fixer:v3.95.33`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (1 day ago)
 - [`bwaidelich/dcb-eventstore:5.0.6`](https://github.com/bwaidelich/dcb-eventstore/releases/tag/5.0.6) (1 day ago)
 - [`bwaidelich/command-jobs:1.5.1`](https://github.com/bwaidelich/command-jobs/releases/tag/1.5.1) (1 day ago)
