@@ -13,7 +13,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 ### Recent articles on [localheinz.com](https://localheinz.com/articles/)
 
 - [Accessing a system-wide Ghostty terminal via hotkey on macOS](https://localheinz.com/articles/2026/11/28/accessing-a-system-wide-ghostty-terminal-via-hotkey-on-macos/) (1 week ago)
-- [Ignoring errors reported by PHPStan](https://localheinz.com/articles/2026/11/22/ignoring-errors-reported-by-phpstan/) (1 week ago)
+- [Ignoring errors reported by PHPStan](https://localheinz.com/articles/2026/11/22/ignoring-errors-reported-by-phpstan/) (2 weeks ago)
 - [Using Taskfiles instead of Makefiles](https://localheinz.com/articles/2026/11/07/using-taskfiles-instead-of-makefiles/) (4 weeks ago)
 - [Installing PHP with Homebrew](https://localheinz.com/articles/2026/10/31/installing-php-with-homebrew/) (1 month ago)
 - [Adopting a reasonable PHP version support policy](https://localheinz.com/articles/2023/09/12/adopting-a-reasonable-php-version-support-policy/) (3 years ago)
@@ -25,16 +25,16 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
-- [`sebastianbergmann/phpunit:13.5.1`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.1) (1 day ago)
-- [`PHP-CS-Fixer/PHP-CS-Fixer:v3.95.33`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (2 days ago)
-- [`bwaidelich/dcb-eventstore:5.0.6`](https://github.com/bwaidelich/dcb-eventstore/releases/tag/5.0.6) (2 days ago)
-- [`bwaidelich/command-jobs:1.5.1`](https://github.com/bwaidelich/command-jobs/releases/tag/1.5.1) (2 days ago)
-- [`bwaidelich/subscription-engine:2.1.0`](https://github.com/bwaidelich/subscription-engine/releases/tag/2.1.0) (3 days ago)
-- [`bwaidelich/dcb-eventstore-doctrine:7.0.1`](https://github.com/bwaidelich/dcb-eventstore-doctrine/releases/tag/7.0.1) (3 days ago)
-- [`teapot-php/status-code:2.6.0`](https://github.com/teapot-php/status-code/releases/tag/2.6.0) (3 days ago)
-- [`friendsoftwig/twigcs:v6.7.0`](https://github.com/friendsoftwig/twigcs/releases/tag/v6.7.0) (3 days ago)
-- [`ergebnis/php-cs-fixer-config:6.69.0`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.0) (3 days ago)
-- [`ergebnis/rector-rules:1.22.3`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.3) (6 days ago)
+- [`sebastianbergmann/phpunit:13.5.1`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.1) (2 days ago)
+- [`PHP-CS-Fixer/PHP-CS-Fixer:v3.95.33`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (3 days ago)
+- [`bwaidelich/dcb-eventstore:5.0.6`](https://github.com/bwaidelich/dcb-eventstore/releases/tag/5.0.6) (3 days ago)
+- [`bwaidelich/command-jobs:1.5.1`](https://github.com/bwaidelich/command-jobs/releases/tag/1.5.1) (3 days ago)
+- [`bwaidelich/subscription-engine:2.1.0`](https://github.com/bwaidelich/subscription-engine/releases/tag/2.1.0) (4 days ago)
+- [`bwaidelich/dcb-eventstore-doctrine:7.0.1`](https://github.com/bwaidelich/dcb-eventstore-doctrine/releases/tag/7.0.1) (4 days ago)
+- [`teapot-php/status-code:2.6.0`](https://github.com/teapot-php/status-code/releases/tag/2.6.0) (4 days ago)
+- [`friendsoftwig/twigcs:v6.7.0`](https://github.com/friendsoftwig/twigcs/releases/tag/v6.7.0) (4 days ago)
+- [`ergebnis/php-cs-fixer-config:6.69.0`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.0) (4 days ago)
+- [`ergebnis/rector-rules:1.22.3`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.3) (1 week ago)
 
 ### Recent followers on GitHub
 
