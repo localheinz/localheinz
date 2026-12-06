@@ -25,6 +25,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
+- [`ergebnis/rector-config:0.6.0`](https://github.com/ergebnis/rector-config/releases/tag/0.6.0) (today)
 - [`sebastianbergmann/phpunit:13.5.1`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.1) (2 days ago)
 - [`PHP-CS-Fixer/PHP-CS-Fixer:v3.95.33`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (3 days ago)
 - [`bwaidelich/dcb-eventstore:5.0.6`](https://github.com/bwaidelich/dcb-eventstore/releases/tag/5.0.6) (3 days ago)
@@ -34,7 +35,6 @@ With my [services](https://localheinz.com/services/), I can help your business b
 - [`teapot-php/status-code:2.6.0`](https://github.com/teapot-php/status-code/releases/tag/2.6.0) (4 days ago)
 - [`friendsoftwig/twigcs:v6.7.0`](https://github.com/friendsoftwig/twigcs/releases/tag/v6.7.0) (4 days ago)
 - [`ergebnis/php-cs-fixer-config:6.69.0`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.0) (4 days ago)
-- [`ergebnis/rector-rules:1.22.3`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.3) (1 week ago)
 
 ### Recent followers on GitHub
 
