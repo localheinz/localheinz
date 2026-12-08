@@ -25,9 +25,9 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
+- [`sebastianbergmann/phpunit:13.5.2`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2) (today)
+- [`ergebnis/rector-config:0.6.1`](https://github.com/ergebnis/rector-config/releases/tag/0.6.1) (today)
 - [`ergebnis/php-cs-fixer-config:6.69.1`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.1) (2 days ago)
-- [`ergebnis/rector-config:0.6.0`](https://github.com/ergebnis/rector-config/releases/tag/0.6.0) (2 days ago)
-- [`sebastianbergmann/phpunit:13.5.1`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.1) (4 days ago)
 - [`PHP-CS-Fixer/PHP-CS-Fixer:v3.95.33`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (5 days ago)
 - [`bwaidelich/dcb-eventstore:5.0.6`](https://github.com/bwaidelich/dcb-eventstore/releases/tag/5.0.6) (5 days ago)
 - [`bwaidelich/command-jobs:1.5.1`](https://github.com/bwaidelich/command-jobs/releases/tag/1.5.1) (5 days ago)
@@ -38,6 +38,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent followers on GitHub
 
+- [`@giovanniclima`](https://github.com/giovanniclima)
 - [`@horstoeko`](https://github.com/horstoeko)
 - [`@a4hmad1`](https://github.com/a4hmad1)
 - [`@wielorzeczownik`](https://github.com/wielorzeczownik)
@@ -47,7 +48,6 @@ With my [services](https://localheinz.com/services/), I can help your business b
 - [`@narupoomc`](https://github.com/narupoomc)
 - [`@infinityabundance`](https://github.com/infinityabundance)
 - [`@nelbeu`](https://github.com/nelbeu)
-- [`@S4IL21`](https://github.com/S4IL21)
 
 <hr>
 
