@@ -25,11 +25,11 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
-- [`bwaidelich/command-jobs:1.6.0`](https://github.com/bwaidelich/command-jobs/releases/tag/1.6.0) (1 day ago)
-- [`ergebnis/rector-rules:1.22.4`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.4) (1 day ago)
-- [`sebastianbergmann/phpunit:13.5.2`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2) (2 days ago)
-- [`ergebnis/rector-config:0.6.1`](https://github.com/ergebnis/rector-config/releases/tag/0.6.1) (2 days ago)
-- [`ergebnis/php-cs-fixer-config:6.69.1`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.1) (4 days ago)
+- [`bwaidelich/command-jobs:1.6.0`](https://github.com/bwaidelich/command-jobs/releases/tag/1.6.0) (2 days ago)
+- [`ergebnis/rector-rules:1.22.4`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.4) (2 days ago)
+- [`sebastianbergmann/phpunit:13.5.2`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2) (3 days ago)
+- [`ergebnis/rector-config:0.6.1`](https://github.com/ergebnis/rector-config/releases/tag/0.6.1) (3 days ago)
+- [`ergebnis/php-cs-fixer-config:6.69.1`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.1) (5 days ago)
 - [`PHP-CS-Fixer/PHP-CS-Fixer:v3.95.33`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (1 week ago)
 - [`bwaidelich/dcb-eventstore:5.0.6`](https://github.com/bwaidelich/dcb-eventstore/releases/tag/5.0.6) (1 week ago)
 - [`bwaidelich/subscription-engine:2.1.0`](https://github.com/bwaidelich/subscription-engine/releases/tag/2.1.0) (1 week ago)
@@ -38,6 +38,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent followers on GitHub
 
+- [`@kremnyi`](https://github.com/kremnyi)
 - [`@giovanniclima`](https://github.com/giovanniclima)
 - [`@horstoeko`](https://github.com/horstoeko)
 - [`@a4hmad1`](https://github.com/a4hmad1)
@@ -47,7 +48,6 @@ With my [services](https://localheinz.com/services/), I can help your business b
 - [`@rexblade58`](https://github.com/rexblade58)
 - [`@narupoomc`](https://github.com/narupoomc)
 - [`@infinityabundance`](https://github.com/infinityabundance)
-- [`@nelbeu`](https://github.com/nelbeu)
 
 <hr>
 
