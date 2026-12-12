@@ -12,7 +12,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent articles on [localheinz.com](https://localheinz.com/articles/)
 
-- [Accessing a system-wide Ghostty terminal via hotkey on macOS](https://localheinz.com/articles/2026/11/28/accessing-a-system-wide-ghostty-terminal-via-hotkey-on-macos/) (1 week ago)
+- [Accessing a system-wide Ghostty terminal via hotkey on macOS](https://localheinz.com/articles/2026/11/28/accessing-a-system-wide-ghostty-terminal-via-hotkey-on-macos/) (2 weeks ago)
 - [Ignoring errors reported by PHPStan](https://localheinz.com/articles/2026/11/22/ignoring-errors-reported-by-phpstan/) (2 weeks ago)
 - [Using Taskfiles instead of Makefiles](https://localheinz.com/articles/2026/11/07/using-taskfiles-instead-of-makefiles/) (1 month ago)
 - [Installing PHP with Homebrew](https://localheinz.com/articles/2026/10/31/installing-php-with-homebrew/) (1 month ago)
@@ -25,11 +25,11 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
-- [`bwaidelich/command-jobs:1.6.0`](https://github.com/bwaidelich/command-jobs/releases/tag/1.6.0) (2 days ago)
-- [`ergebnis/rector-rules:1.22.4`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.4) (2 days ago)
-- [`sebastianbergmann/phpunit:13.5.2`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2) (3 days ago)
-- [`ergebnis/rector-config:0.6.1`](https://github.com/ergebnis/rector-config/releases/tag/0.6.1) (3 days ago)
-- [`ergebnis/php-cs-fixer-config:6.69.1`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.1) (5 days ago)
+- [`bwaidelich/command-jobs:1.6.0`](https://github.com/bwaidelich/command-jobs/releases/tag/1.6.0) (3 days ago)
+- [`ergebnis/rector-rules:1.22.4`](https://github.com/ergebnis/rector-rules/releases/tag/1.22.4) (3 days ago)
+- [`sebastianbergmann/phpunit:13.5.2`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2) (4 days ago)
+- [`ergebnis/rector-config:0.6.1`](https://github.com/ergebnis/rector-config/releases/tag/0.6.1) (4 days ago)
+- [`ergebnis/php-cs-fixer-config:6.69.1`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.1) (6 days ago)
 - [`PHP-CS-Fixer/PHP-CS-Fixer:v3.95.33`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (1 week ago)
 - [`bwaidelich/dcb-eventstore:5.0.6`](https://github.com/bwaidelich/dcb-eventstore/releases/tag/5.0.6) (1 week ago)
 - [`bwaidelich/subscription-engine:2.1.0`](https://github.com/bwaidelich/subscription-engine/releases/tag/2.1.0) (1 week ago)
