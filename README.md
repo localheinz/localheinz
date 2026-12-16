@@ -25,6 +25,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
+- [`ergebnis/phpstan-rules:2.20.0`](https://github.com/ergebnis/phpstan-rules/releases/tag/2.20.0) (today)
 - [`sebastianbergmann/phpunit:13.5.4`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4) (today)
 - [`bwaidelich/subscription-engine:2.2.0`](https://github.com/bwaidelich/subscription-engine/releases/tag/2.2.0) (1 day ago)
 - [`ergebnis/rector-rules:1.23.0`](https://github.com/ergebnis/rector-rules/releases/tag/1.23.0) (2 days ago)
@@ -34,7 +35,6 @@ With my [services](https://localheinz.com/services/), I can help your business b
 - [`PHP-CS-Fixer/PHP-CS-Fixer:v3.95.33`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (1 week ago)
 - [`bwaidelich/dcb-eventstore:5.0.6`](https://github.com/bwaidelich/dcb-eventstore/releases/tag/5.0.6) (1 week ago)
 - [`bwaidelich/dcb-eventstore-doctrine:7.0.1`](https://github.com/bwaidelich/dcb-eventstore-doctrine/releases/tag/7.0.1) (2 weeks ago)
-- [`teapot-php/status-code:2.6.0`](https://github.com/teapot-php/status-code/releases/tag/2.6.0) (2 weeks ago)
 
 ### Recent followers on GitHub
 
