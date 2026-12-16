@@ -25,7 +25,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
-- [`sebastianbergmann/phpunit:13.5.3`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.3) (today)
+- [`sebastianbergmann/phpunit:13.5.4`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4) (today)
 - [`bwaidelich/subscription-engine:2.2.0`](https://github.com/bwaidelich/subscription-engine/releases/tag/2.2.0) (1 day ago)
 - [`ergebnis/rector-rules:1.23.0`](https://github.com/ergebnis/rector-rules/releases/tag/1.23.0) (2 days ago)
 - [`ergebnis/rector-config:0.7.0`](https://github.com/ergebnis/rector-config/releases/tag/0.7.0) (2 days ago)
