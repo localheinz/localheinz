@@ -25,16 +25,16 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
-- [`bwaidelich/subscription-engine:2.2.0`](https://github.com/bwaidelich/subscription-engine/releases/tag/2.2.0) (today)
-- [`ergebnis/rector-rules:1.23.0`](https://github.com/ergebnis/rector-rules/releases/tag/1.23.0) (1 day ago)
-- [`ergebnis/rector-config:0.7.0`](https://github.com/ergebnis/rector-config/releases/tag/0.7.0) (1 day ago)
-- [`bwaidelich/command-jobs:1.6.0`](https://github.com/bwaidelich/command-jobs/releases/tag/1.6.0) (6 days ago)
-- [`sebastianbergmann/phpunit:13.5.2`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.2) (1 week ago)
+- [`sebastianbergmann/phpunit:13.5.3`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.3) (today)
+- [`bwaidelich/subscription-engine:2.2.0`](https://github.com/bwaidelich/subscription-engine/releases/tag/2.2.0) (1 day ago)
+- [`ergebnis/rector-rules:1.23.0`](https://github.com/ergebnis/rector-rules/releases/tag/1.23.0) (2 days ago)
+- [`ergebnis/rector-config:0.7.0`](https://github.com/ergebnis/rector-config/releases/tag/0.7.0) (2 days ago)
+- [`bwaidelich/command-jobs:1.6.0`](https://github.com/bwaidelich/command-jobs/releases/tag/1.6.0) (1 week ago)
 - [`ergebnis/php-cs-fixer-config:6.69.1`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.1) (1 week ago)
 - [`PHP-CS-Fixer/PHP-CS-Fixer:v3.95.33`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (1 week ago)
 - [`bwaidelich/dcb-eventstore:5.0.6`](https://github.com/bwaidelich/dcb-eventstore/releases/tag/5.0.6) (1 week ago)
-- [`bwaidelich/dcb-eventstore-doctrine:7.0.1`](https://github.com/bwaidelich/dcb-eventstore-doctrine/releases/tag/7.0.1) (1 week ago)
-- [`teapot-php/status-code:2.6.0`](https://github.com/teapot-php/status-code/releases/tag/2.6.0) (1 week ago)
+- [`bwaidelich/dcb-eventstore-doctrine:7.0.1`](https://github.com/bwaidelich/dcb-eventstore-doctrine/releases/tag/7.0.1) (2 weeks ago)
+- [`teapot-php/status-code:2.6.0`](https://github.com/teapot-php/status-code/releases/tag/2.6.0) (2 weeks ago)
 
 ### Recent followers on GitHub
 
@@ -46,8 +46,8 @@ With my [services](https://localheinz.com/services/), I can help your business b
 - [`@Dvurechensky`](https://github.com/Dvurechensky)
 - [`@rexblade58`](https://github.com/rexblade58)
 - [`@narupoomc`](https://github.com/narupoomc)
+- [`@infinityabundance`](https://github.com/infinityabundance)
 - [`@nelbeu`](https://github.com/nelbeu)
-- [`@Meacue`](https://github.com/Meacue)
 
 <hr>
 
