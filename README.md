@@ -25,12 +25,12 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent releases I have contributed to
 
-- [`shivammathur/setup-php:2.41.0`](https://github.com/shivammathur/setup-php/releases/tag/2.41.0) (today)
-- [`ergebnis/phpstan-rules:2.20.0`](https://github.com/ergebnis/phpstan-rules/releases/tag/2.20.0) (1 day ago)
-- [`sebastianbergmann/phpunit:13.5.4`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4) (1 day ago)
-- [`bwaidelich/subscription-engine:2.2.0`](https://github.com/bwaidelich/subscription-engine/releases/tag/2.2.0) (2 days ago)
-- [`ergebnis/rector-rules:1.23.0`](https://github.com/ergebnis/rector-rules/releases/tag/1.23.0) (3 days ago)
-- [`ergebnis/rector-config:0.7.0`](https://github.com/ergebnis/rector-config/releases/tag/0.7.0) (3 days ago)
+- [`shivammathur/setup-php:2.41.0`](https://github.com/shivammathur/setup-php/releases/tag/2.41.0) (1 day ago)
+- [`ergebnis/phpstan-rules:2.20.0`](https://github.com/ergebnis/phpstan-rules/releases/tag/2.20.0) (2 days ago)
+- [`sebastianbergmann/phpunit:13.5.4`](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4) (2 days ago)
+- [`bwaidelich/subscription-engine:2.2.0`](https://github.com/bwaidelich/subscription-engine/releases/tag/2.2.0) (3 days ago)
+- [`ergebnis/rector-rules:1.23.0`](https://github.com/ergebnis/rector-rules/releases/tag/1.23.0) (4 days ago)
+- [`ergebnis/rector-config:0.7.0`](https://github.com/ergebnis/rector-config/releases/tag/0.7.0) (4 days ago)
 - [`bwaidelich/command-jobs:1.6.0`](https://github.com/bwaidelich/command-jobs/releases/tag/1.6.0) (1 week ago)
 - [`ergebnis/php-cs-fixer-config:6.69.1`](https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.1) (1 week ago)
 - [`PHP-CS-Fixer/PHP-CS-Fixer:v3.95.33`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) (2 weeks ago)
