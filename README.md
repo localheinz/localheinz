@@ -38,6 +38,7 @@ With my [services](https://localheinz.com/services/), I can help your business b
 
 ### Recent followers on GitHub
 
+- [`@savinmikhail`](https://github.com/savinmikhail)
 - [`@kremnyi`](https://github.com/kremnyi)
 - [`@giovanniclima`](https://github.com/giovanniclima)
 - [`@horstoeko`](https://github.com/horstoeko)
@@ -47,7 +48,6 @@ With my [services](https://localheinz.com/services/), I can help your business b
 - [`@rexblade58`](https://github.com/rexblade58)
 - [`@narupoomc`](https://github.com/narupoomc)
 - [`@infinityabundance`](https://github.com/infinityabundance)
-- [`@nelbeu`](https://github.com/nelbeu)
 
 <hr>
 
